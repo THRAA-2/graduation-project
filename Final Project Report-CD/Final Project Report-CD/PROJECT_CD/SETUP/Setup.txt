@@ -1,0 +1,7 @@
+**Setup Steps**:
+
+1. **Install dependencies**: `npm install`
+2. **Configure environment**: Create `.env` file with database credentials
+3. **Setup database**: `npm run db:push`
+4. **Start development**: `npm run dev`
+5. **Access application**: http://localhost:5000

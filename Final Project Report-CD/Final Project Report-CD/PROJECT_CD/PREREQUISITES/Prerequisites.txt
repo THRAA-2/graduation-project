@@ -1,0 +1,5 @@
+**Prerequisites**:
+
+1. Node.js (v24 or later)
+2. PostgreSQL database (Neon recommended)
+3. Git (optional but recommended)
